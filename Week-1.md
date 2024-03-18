@@ -11,4 +11,5 @@ De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te 
 
 
 ## Ontwerpen
-<img src="" width="500px">
+### Wireflow
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/14ab19c5-3040-4f2a-8332-83f27c579726" width="500px">
