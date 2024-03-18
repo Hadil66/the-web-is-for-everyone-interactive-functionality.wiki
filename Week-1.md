@@ -8,3 +8,7 @@ Het is de bedoeling om een website te maken waar de eindgebruikers in staat zijn
 De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te voeden doormiddel van de methodes af te spelen en de progressie te kunnen volgen van hun kind.
 
 **User story over User Generated Content:** Als gebruiker wil ik een playlist kunnen aanmaken.
+
+
+## Ontwerpen
+<img src="" width="500px">
