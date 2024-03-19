@@ -24,3 +24,5 @@ De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te 
 <img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/ba0c2b4a-7cc5-4818-bba5-2a98c263d644" width="800px">
 
 Ik heb een wireflow gemaakt daaronder heb ik de routes aangegeven. Ook heb ik de data genoteerd die opgehaald of gepost wordt. 
+
+# Dinsdag 
