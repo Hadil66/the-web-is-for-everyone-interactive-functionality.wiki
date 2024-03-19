@@ -2,6 +2,15 @@
 ## Analyseren
 **Doel:** Ontwerp en maak een interactieve functionaliteit voor je opdrachtgever op basis van een user story. De user stories waar je aan gaat werken gaan over User Generatied Content. Hiervoor moet je data opslaan met een formulier en POST.
 
+**Definitions of done:**
+
+* Jouw gebruikers kunnen iets achterlaten of toevoegen op jouw website (user generated content)
+* Je website is online gepubliceerd
+* Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
+* Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express, EJS en een REST API en HTML, CSS en misschien client-side JS
+* Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
+* Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast
+
 ### User story
 Het is de bedoeling om een website te maken waar de eindgebruikers in staat zijn om content van de methode af te kunnen spelen en die de onderzoekers in staat stelt om data te verzamelen om vanuit daar de progressie van de methode te kunnen analyseren. Ik heb hierbij deze user story bedacht:
 
