@@ -33,4 +33,4 @@ Ik heb een wireflow gemaakt daaronder heb ik de routes aangegeven. Ook heb ik de
 # Woensdag 20 maart
 ## Ontwerpen 
 ### Button states
-<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/a4994e03-3e7d-4edb-9819-071543df671f" width="800px">
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/a4994e03-3e7d-4edb-9819-071543df671f" width="300px">
