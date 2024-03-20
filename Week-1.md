@@ -29,3 +29,8 @@ Ik heb een wireflow gemaakt daaronder heb ik de routes aangegeven. Ook heb ik de
 ## Ontwerpen
 ### UML diagram
 <img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/c2d75e9d-36ed-4e32-bcdd-6b47da5246d1" width="800px">
+
+# Woensdag 20 maart
+## Ontwerpen 
+### Button states
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/a4994e03-3e7d-4edb-9819-071543df671f" width="800px">
