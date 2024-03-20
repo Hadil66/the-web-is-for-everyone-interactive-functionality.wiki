@@ -41,3 +41,19 @@ Ik heb een wireflow gemaakt daaronder heb ik de routes aangegeven. Ook heb ik de
 [Commit 1](https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/319a8da47dd8fa20d69c898627d455049e0ff3b3) Als eerst heb ik de helpers, views en public mapje gekopieerd. Ook heb ik de server.js aangevuld met de basic routes.
 
 <img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/79af9c5d-f28b-4f86-95c9-2ff70da191f1" width="500px">
+
+
+[Commit 2](https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/b4ae3bfc31aeaa0a44b3f1b498fa0646976f96a6) Hier heb ik de 'all stories' pagina gemaakt met een searchbar en select met een aantal options. Voor de options heb ik de data uit de Directus API gehaald. 
+
+```           
+ <select name="selectLanguage" id="select3">
+                <option disabled selected value>Language</option>
+                <% language.forEach(language => { %>
+                <option><%=language.language%></option>
+                <% }) %>
+            </select>
+```
+
+<img src= "https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/055d55be-6570-4f1a-ba8a-633c11f55307" height= "400px">
+<img src= "https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/78a04e9e-75d1-4956-b252-0f079d968107" height= "400px">
+
