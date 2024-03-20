@@ -34,3 +34,8 @@ Ik heb een wireflow gemaakt daaronder heb ik de routes aangegeven. Ook heb ik de
 ## Ontwerpen 
 ### Button states
 <img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/a4994e03-3e7d-4edb-9819-071543df671f" width="300px">
+
+## Bouwen
+Als eerst heb ik de helpers, views en public mapje gekopieerd. Ook heb ik de server.js aangevuld met de basic routes.
+
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/79af9c5d-f28b-4f86-95c9-2ff70da191f1" width="500px">
