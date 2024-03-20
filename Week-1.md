@@ -20,9 +20,12 @@ De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te 
 
 
 ## Ontwerpen
-### Wireflow / UML diagram
+### Wireflow 
 <img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/ba0c2b4a-7cc5-4818-bba5-2a98c263d644" width="800px">
 
 Ik heb een wireflow gemaakt daaronder heb ik de routes aangegeven. Ook heb ik de data genoteerd die opgehaald of gepost wordt. 
 
-# Dinsdag 
+# Dinsdag 19 maart
+## Ontwerpen
+### UML diagram
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/c2d75e9d-36ed-4e32-bcdd-6b47da5246d1" width="800px">
