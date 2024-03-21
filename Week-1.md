@@ -72,4 +72,4 @@ Ik ben begonnen met het maken van een breakdownschets voor de 'make a playlist' 
 [Commit 3](https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/f8a0b3bceae2bc17f6812f6f4214d9ec3d6a86e4) Ik heb de dialog gemaakt met vooral de styling. De JavaScript is nog niet werkend.
 
 
-<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/2d8940a9-e2b1-408e-9a90-168f339c6d3c" width="300px">
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/2d8940a9-e2b1-408e-9a90-168f339c6d3c" height="300px">
