@@ -21,20 +21,24 @@ De gebruiker van TuMi Mundo wil dat het mogelijk is om hun kind tweetalig op te 
 
 ## Ontwerpen
 ### Wireflow 
-<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/ba0c2b4a-7cc5-4818-bba5-2a98c263d644" width="800px">
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/ba0c2b4a-7cc5-4818-bba5-2a98c263d644" width="600px">
 
 Ik heb een wireflow gemaakt daaronder heb ik de routes aangegeven. Ook heb ik de data genoteerd die opgehaald of gepost wordt. 
 
 # Dinsdag 19 maart
 ## Ontwerpen
 ### UML diagram
-<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/c2d75e9d-36ed-4e32-bcdd-6b47da5246d1" width="800px">
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/c2d75e9d-36ed-4e32-bcdd-6b47da5246d1" width="600px">
 
 # Woensdag 20 maart
 ## Ontwerpen 
 ### Button states
 <img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/a4994e03-3e7d-4edb-9819-071543df671f" width="300px"> 
 <img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/76aa3063-b301-453b-b55e-1fda79610b94" width="300px"> 
+
+Verder heb ik ook een (mini) breakdownschets gemaakt voor de stories pagina.
+
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/141ff26b-d29b-4d27-b390-0e3f65842e6a" width="300px">
 
 
 ## Bouwen
@@ -56,4 +60,11 @@ Ik heb een wireflow gemaakt daaronder heb ik de routes aangegeven. Ook heb ik de
 
 <img src= "https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/055d55be-6570-4f1a-ba8a-633c11f55307" height= "400px">
 <img src= "https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/78a04e9e-75d1-4956-b252-0f079d968107" height= "400px">
+
+
+# Donderdag 21 maart 
+## Ontwerpen
+Ik ben begonnen met het maken van een breakdownschets voor de 'make a playlist' button en pop up. 
+
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/40cc41d6-1c25-4371-9368-a0b9da5b1cfb" width="300px">
 
