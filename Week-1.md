@@ -83,8 +83,10 @@ Ik ben begonnen met het maken van een breakdownschets voor de 'make a playlist' 
 * ☐ dialop pop up
 * ☐ button active als de input is ingevuld
 * ☐ code checken
+* ☐ svg's in partials
+
 
 ### Code en design review
 
-De plus; 'make a plsylist' button die een dialog opent kan ook als `a href` die een nieuwe pagina opent.
-( a href nAAR /LESSONS/ADD-PLAYLIST LINK NAAR NIEUWE PAGINA IPV POP UP )
+* De plus; 'make a plsylist' button die een dialog opent kan ook als `a href` die een nieuwe pagina opent. ( a href nAAR /LESSONS/ADD-PLAYLIST LINK NAAR NIEUWE PAGINA IPV POP UP )
+* Svg's als partials schrijven en dat in de ejs includen waar je het nodig hebt.
