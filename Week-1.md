@@ -86,8 +86,19 @@ Ik ben begonnen met het maken van een breakdownschets voor de 'make a playlist' 
 * ☐ svg's in partials
 * ☐ dialog veranderen naar new page
 
-
 ### Code en design review
-
 * De plus; 'make a plsylist' button die een dialog opent kan ook als `a href` die een nieuwe pagina opent. ( a href nAAR /LESSONS/ADD-PLAYLIST LINK NAAR NIEUWE PAGINA IPV POP UP )
 * Svg's als partials schrijven en dat in de ejs includen waar je het nodig hebt.
+
+## Bouwen
+[Commit 4](https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/c8a6e0a412a97359d238404f1c4b5e4bffe18ba8) In deze commit is te zien dat ik de layout heb verbeterd. 
+Als eerst heb ik de width van de main aangepast. Nu zie je geen wit randje aan de rechterkant in de mobile version. 
+```
+ width: 100%;
+ width: 100dvh;
+``` 
+Ook heb ik van de 'own playlist'sectie 1 `ul` gemaakt in plaats van twee. Nu komen de playlists en 'make de playlist' button onder elkaar te staan.
+
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/402c5803-bf90-4a83-9e7b-e8872a938879" width="200px"> 
+
+
