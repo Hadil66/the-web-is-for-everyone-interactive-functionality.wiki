@@ -84,6 +84,7 @@ Ik ben begonnen met het maken van een breakdownschets voor de 'make a playlist' 
 * ☐ button active als de input is ingevuld
 * ☐ code checken
 * ☐ svg's in partials
+* ☐ dialog veranderen naar new page
 
 
 ### Code en design review
