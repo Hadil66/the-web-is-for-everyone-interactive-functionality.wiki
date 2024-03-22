@@ -73,3 +73,6 @@ Ik ben begonnen met het maken van een breakdownschets voor de 'make a playlist' 
 
 
 <img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/2d8940a9-e2b1-408e-9a90-168f339c6d3c" height="300px">
+
+# Vrijdag 22 maart
+## Analyseren
