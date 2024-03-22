@@ -83,3 +83,8 @@ Ik ben begonnen met het maken van een breakdownschets voor de 'make a playlist' 
 * ☐ dialop pop up
 * ☐ button active als de input is ingevuld
 * ☐ code checken
+
+### Code en design review
+
+De plus; 'make a plsylist' button die een dialog opent kan ook als `a href` die een nieuwe pagina opent.
+( a href nAAR /LESSONS/ADD-PLAYLIST LINK NAAR NIEUWE PAGINA IPV POP UP )
