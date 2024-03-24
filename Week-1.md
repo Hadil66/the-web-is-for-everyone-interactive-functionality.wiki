@@ -103,3 +103,15 @@ Ook heb ik van de 'own playlist'sectie 1 `ul` gemaakt in plaats van twee. Nu kom
 
 
 [Commit 5](https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/8ac5d3b5b0c3084af726d7252c0ab4bd09ccd677) Ik heb de dialog veranderd naar een nieuwe pagina. Als je dus een nieuwe playlist wil maken wordt je naar een andere pagina 
+
+```
+                <a href="/add-a-playlist">
+                    <li class="makeAPlaylistBtn">
+                          <svg width="68" height="68" viewBox="0 0 68 68" xmlns="http://www.w3.org/2000/svg"><rect x="30" width="8" height="68" rx="4"/>
+                             <rect x="68" y="30" width="8" height="68" rx="4" transform="rotate(90 68 30)"/>
+                          </svg>
+                       <p>Make a playlist!</p>
+                       <p>Add your favourite stories in one playlist</p>
+                    </li>
+                </a>
+```
