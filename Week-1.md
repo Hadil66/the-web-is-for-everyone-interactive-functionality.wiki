@@ -101,4 +101,5 @@ Ook heb ik van de 'own playlist'sectie 1 `ul` gemaakt in plaats van twee. Nu kom
 
 <img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/402c5803-bf90-4a83-9e7b-e8872a938879" width="200px"> 
 
+
 [Commit 5](https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/8ac5d3b5b0c3084af726d7252c0ab4bd09ccd677) Ik heb de dialog veranderd naar een nieuwe pagina. Als je dus een nieuwe playlist wil maken wordt je naar een andere pagina 
