@@ -77,7 +77,7 @@ Ik ben begonnen met het maken van een breakdownschets voor de 'make a playlist' 
 # Vrijdag 22 maart
 ## Analyseren
 **Todo:**
-* ☐ lay-out verbeteren
+* ✔️lay-out verbeteren
 * ☐ responsive maken
 * ✔️ stories page
 * ☐ dialop pop up
