@@ -5,6 +5,9 @@
 * ☐ button active als de input is ingevuld
 * ☐ code checken
 * ✔️ svg's in partials
+* ☐ border-radius in :root
+* ☐ kleuren enhancen
+
 
 ## Analyseren 
 Ik heb met [Can I Use](https://caniuse.com/) de gebruikte HTML en CSS elementen in mijn leertaak geanalyseerd.
