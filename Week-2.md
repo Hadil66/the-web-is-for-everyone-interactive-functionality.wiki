@@ -5,7 +5,7 @@
 * ☐ button active als de input is ingevuld
 * ☐ code checken
 * ✔️ svg's in partials
-* ☐ border-radius in :root
+* ✔️ border-radius in :root
 * ☐ kleuren enhancen
 
 
