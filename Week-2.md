@@ -24,7 +24,7 @@ Ik heb met [Can I Use](https://caniuse.com/) de gebruikte HTML en CSS elementen 
 
 De `cursor` werkt niet op mobile devices  
 
-* <img src= "https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/5c672614-dc06-4360-ab46-d70e75fc2eca" width="500px">
+ <img src= "https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/5c672614-dc06-4360-ab46-d70e75fc2eca" width="500px">
 
 [Commit 6](https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/163fbbf451703de45d464415a44902f888d5f62e) Ik heb de SVG's in partials geschreven en in de ejs gelinkt. 
 
