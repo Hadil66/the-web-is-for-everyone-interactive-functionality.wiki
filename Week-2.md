@@ -12,7 +12,7 @@
 ## Analyseren 
 Ik heb met [Can I Use](https://caniuse.com/) de gebruikte HTML en CSS elementen in mijn leertaak geanalyseerd.
 **HTML:**
-`dialog `werkt niet op opera mini en KaiOs Browser. Verder werkt `dialog` op alle browsers.
+`dialog` werkt niet op opera mini en KaiOs Browser. Verder werkt `dialog` op alle browsers.
 
  <img src= "https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/32545801-5327-426e-a9fc-752804059686" width="500px">
 
