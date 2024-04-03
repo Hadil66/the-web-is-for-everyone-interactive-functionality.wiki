@@ -6,7 +6,7 @@
 * ✔️ button active als de input is ingevuld
 * ☐ code checken / refactoren
 * ☐ kleuren enhancen
-* ☐ new playlist
+* ☐ new playlist met array
 * ☐ homepage background animeren
 * ☐ flag image
 * ☐ carrousel verbeteren
