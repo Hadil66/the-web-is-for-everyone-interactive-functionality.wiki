@@ -4,5 +4,5 @@
 * ☐ ul background eerste story
 * ☐ responsive maken
 * ☐ button active als de input is ingevuld
-* ☐ code checken
+* ☐ code checken / refactoren
 * ☐ kleuren enhancen
