@@ -13,6 +13,7 @@
 * ✔️ upload image
 * ☐ lighthouse en toegankelijkheids test
 * ☐ navigatiebalk maken
+* ☐ toegankelijk maken
 
 **DOD:**
 * ☐ Jouw gebruikers kunnen iets achterlaten of toevoegen op jouw website (user generated content)
