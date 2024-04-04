@@ -39,3 +39,4 @@ feedback opdrachtgever:
 * images bij de stories om ze in een playlist te zetten
 * 
 
+**VOLGENDE SPRINT REVIEW: WOENSDAG 8 MEI**
