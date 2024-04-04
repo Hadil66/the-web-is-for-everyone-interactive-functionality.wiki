@@ -12,6 +12,7 @@
 * ✔️ carrousel verbeteren
 * ✔️ upload image
 * ☐ lighthouse en toegankelijkheids test
+* ☐ navigatiebalk maken
 
 **DOD:**
 * ☐ Jouw gebruikers kunnen iets achterlaten of toevoegen op jouw website (user generated content)
@@ -30,3 +31,11 @@ homepage https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functio
 aanpassingen https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/1553ada37b742b39cf60b4ff34b1cd81f1e16c26
 
 ![image](https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/6cb16e11-15f6-4fa6-84be-4e09557dd6a3)
+
+# Donderdag 4 april
+## Sprint review 
+feedback opdrachtgever:
+* getallen zetten zodat het te zien is dat je kan scrollen
+* images bij de stories om ze in een playlist te zetten
+* 
+
