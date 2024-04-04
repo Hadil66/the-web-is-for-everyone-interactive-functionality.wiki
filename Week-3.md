@@ -7,9 +7,9 @@
 * ☐ code checken / refactoren
 * ☐ kleuren enhancen
 * ☐ new playlist met array
-* ☐ homepage background animeren
-* ☐ flag image
-* ☐ carrousel verbeteren
+* ✔️ homepage background animeren
+* ✔️ flag image
+* ✔️ carrousel verbeteren
 * ✔️ upload image
 * ☐ lighthouse en toegankelijkheids test
 
@@ -23,4 +23,10 @@
 
 ## Bouwen
 
-upload image + commit linken
+upload image https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/bb806b64825f2af2a2377f4a24ffda4210fdc4d5
+
+homepage https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/096348903378a283aa832fd4142e260d1dbbf70a
+
+aanpassingen https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/1553ada37b742b39cf60b4ff34b1cd81f1e16c26
+
+![image](https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/6cb16e11-15f6-4fa6-84be-4e09557dd6a3)
