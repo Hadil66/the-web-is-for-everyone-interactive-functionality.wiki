@@ -28,6 +28,7 @@ De kleur #7095C2 had een grotere contrast dan de kleuren hierboven. Ik heb daaro
 
 ## Bouwen
 [Commit 5](https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/commit/bb806b64825f2af2a2377f4a24ffda4210fdc4d5) Ik heb een upload image input gemaakt. De interactie is een nieuwe playlist maken. Je kan de playlist een naam en afbeelding geven.
+
 <img src= "https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/d91b7394-15bf-420e-ac63-786f042fe672" width="300px"> 
 
 ```
